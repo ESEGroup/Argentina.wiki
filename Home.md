@@ -14,7 +14,7 @@ Repositório do projeto do grupo Argentina
 
 ## Outros Repositórios
 
-* [Pasta no Google Drive (aberta para poli, necessário pedir permissões para e-mails de fora)](https://drive.google.com/drive/folders/0B9KzODa76VroQktXLXZlMVhGZDg?usp=sharing)
+* [Pasta no Google Drive (aberta para poli, necessário pedir permissão para e-mail de fora)](https://drive.google.com/drive/folders/0B9KzODa76VroQktXLXZlMVhGZDg?usp=sharing)
 
 ## Desenvolvedores
 
