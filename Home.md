@@ -5,12 +5,12 @@ Repositório do projeto do grupo Argentina
 ## Artefatos de Documentação
 
 * [Especificação de Requisitos v.1.12 (.pdf)](https://www.dropbox.com/s/qvn1zzm4us6x7ia/Lista-Requisitos-Argentina-v.1.12.pdf?dl=0)
-* [Especificação dos Casos de Uso v.1.10 (.pdf)]
+* [Especificação dos Casos de Uso v.1.10 (.pdf)](https://www.dropbox.com/s/2q8hzrofc5v5z5l/Casos-de-Uso-Argentina-v.1.10.pdf?dl=0)
 * [Diagrama dos Casos de Uso v.1.01 (.png)](https://www.dropbox.com/s/2x27f0ryl0c73tk/DiagramaCasosDeUsoV1.01.png?dl=0)
 * [Diagrama de Contexto (.png)](https://www.dropbox.com/s/oaxnmllaq5y8b0r/Diagrama%20de%20Contexto.png?dl=0)
 * [Diagrama de Classes v.1.01 (.png)](https://www.dropbox.com/s/qbe36tsiq4hke2v/Diagrama-Classes-Argentina-v1.01.png?dl=0)
 * [Diagrama de Sequência (.pdf)](https://www.dropbox.com/s/6vbzxscb83z9wqt/Diagrama-Sequencia-Argentina.pdf?dl=0)
-* [Indicação do Planejamento das Releases]
+* [Indicação do Planejamento das Releases](https://docs.google.com/spreadsheets/d/1q0acyx-8JoeOInzLAvCCK9mcuqAyUpPzGM8VVJ3fnUI/edit#gid=0)
 
 ## Outros Repositórios
 
