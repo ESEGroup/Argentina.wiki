@@ -11,6 +11,7 @@ Repositório do projeto do grupo Argentina
 * [Diagrama de Classes v.1.01 (.png)](https://www.dropbox.com/s/qbe36tsiq4hke2v/Diagrama-Classes-Argentina-v1.01.png?dl=0)
 * [Diagrama de Sequência (.pdf)](https://www.dropbox.com/s/6vbzxscb83z9wqt/Diagrama-Sequencia-Argentina.pdf?dl=0)
 * [Indicação do Planejamento das Releases](https://docs.google.com/spreadsheets/d/1q0acyx-8JoeOInzLAvCCK9mcuqAyUpPzGM8VVJ3fnUI/edit#gid=0)
+* [Plano de Testes (.pdf)](https://www.dropbox.com/s/2to131gvekhqsxo/Plano-de-Testes-Argentina-v1.00.pdf?dl=0)
 
 ## Outros Repositórios
 
